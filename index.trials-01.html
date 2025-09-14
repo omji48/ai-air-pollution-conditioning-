@@ -1,0 +1,363 @@
+
+<!DOCTYPE html> <html lang="en"> <head>     <meta charset="UTF-8">     <meta name="viewport" content="width=device-width, initial-scale=1.0">     <title>AI Smoke Purification Technology - Clean Air for a Better Future</title>     <script src="https://cdn.tailwindcss.com"></script>     <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">     <style>         /* Custom animations and styles */         @keyframes float {             0%, 100% { transform: translateY(0px); }             50% { transform: translateY(-20px); }         }                  @keyframes pulse-glow {             0%, 100% { box-shadow: 0 0 20px rgba(59, 130, 246, 0.5); }             50% { box-shadow: 0 0 40px rgba(59, 130, 246, 0.8); }         }                  .float-animation { animation: float 6s ease-in-out infinite; }         .pulse-glow { animation: pulse-glow 2s ease-in-out infinite; }                  .gradient-bg {             background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);         }                  .dark .gradient-bg {             background: linear-gradient(135deg, #2d3748 0%, #1a202c 100%);         }                  /* Smooth scrolling */         html { scroll-behavior: smooth; }                  /* Custom gauge styles */         .gauge-container {             position: relative;             width: 200px;             height: 200px;         }                  .gauge-bg {             stroke: #e5e7eb;             stroke-width: 10;             fill: none;         }                  .gauge-fill {             stroke: #3b82f6;             stroke-width: 10;             fill: none;             stroke-linecap: round;             transition: stroke-dasharray 0.5s ease;         }                  /* Dark mode styles */         .dark {             background-color: #1a202c;             color: #f7fafc;         }                  .dark .bg-white { background-color: #2d3748; }         .dark .text-gray-800 { color: #f7fafc; }         .dark .text-gray-600 { color: #cbd5e0; }         .dark .border-gray-200 { border-color: #4a5568; }     </style> </head> <body class="transition-colors duration-300">     <!-- Navigation -->     <nav class="fixed top-0 w-full bg-white/90 dark:bg-gray-800/90 backdrop-blur-md z-50 shadow-lg">         <div class="container mx-auto px-6 py-4">             <div class="flex justify-between items-center">                 <div class="text-2xl font-bold text-blue-600 dark:text-blue-400">                     <i class="fas fa-wind mr-2"></i>CleanTech AI                 </div>                 <div class="hidden md:flex space-x-8">                     <a href="#home" class="hover:text-blue-600 transition-colors">Home</a>                     <a href="#about" class="hover:text-blue-600 transition-colors">About</a>                     <a href="#features" class="hover:text-blue-600 transition-colors">Features</a>                     <a href="#dashboard" class="hover:text-blue-600 transition-colors">Live Dashboard</a>                     <a href="#insights" class="hover:text-blue-600 transition-colors">AI Insights</a>                     <a href="#contact" class="hover:text-blue-600 transition-colors">Contact</a>                 </div>                 <button id="darkModeToggle" class="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors">                     <i class="fas fa-moon dark:hidden"></i>                     <i class="fas fa-sun hidden dark:inline"></i>                 </button>             </div>         </div>     </nav>      <!-- Hero Section -->     <section id="home" class="min-h-screen gradient-bg flex items-center justify-center text-white relative overflow-hidden">         <div class="absolute inset-0 opacity-20">             <div class="absolute top-20 left-20 w-32 h-32 bg-white rounded-full float-animation"></div> <div class="absolute top-40 right-32 w-24 h-24 bg-blue-300 rounded-full float-animation" style="animation-delay: -2s;"></div>             <div class="absolute bottom-32 left-1/3 w-20 h-20 bg-purple-300 rounded-full float-animation" style="animation-delay: -4s;"></div>         </div>                  <div class="text-center z-10 max-w-4xl mx-auto px-6">             <h1 class="text-6xl md:text-8xl font-bold mb-6 animate-fade-in">                 AI Smoke Purification Technology             </h1>             <p class="text-2xl md:text-3xl mb-8 opacity-90">                 Clean Air for a Better Future             </p>             <p class="text-lg md:text-xl mb-12 max-w-2xl mx-auto opacity-80">                 Revolutionary AI-powered smoke purification system that combines IoT sensors, machine learning, and real-time analytics to deliver unprecedented air quality control.             </p>             <button onclick="document.getElementById('about').scrollIntoView()"                      class="bg-white text-blue-600 px-8 py-4 rounded-full text-xl font-semibold hover:bg-blue-50 transform hover:scale-105 transition-all duration-300 pulse-glow">                 <i class="fas fa-rocket mr-2"></i>Explore Technology             </button>         </div>     </section>      <!-- About Section -->     <section id="about" class="py-20 bg-white dark:bg-gray-800">         <div class="container mx-auto px-6">             <div class="text-center mb-16">                 <h2 class="text-5xl font-bold text-gray-800 dark:text-white mb-6">About Our Technology</h2>                 <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">                     Transforming industrial air quality through intelligent smoke purification systems                 </p>             </div>                          <div class="grid md:grid-cols-3 gap-12">                 <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-blue-50 to-indigo-100 dark:from-gray-700 dark:to-gray-600 hover:transform hover:scale-105 transition-all duration-300">                     <div class="w-20 h-20 bg-blue-600 rounded-full flex items-center justify-center mx-auto mb-6">                         <i class="fas fa-industry text-3xl text-white"></i>                     </div>                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">Industrial Need</h3>                     <p class="text-gray-600 dark:text-gray-300">                         Industries generate harmful smoke containing PM2.5, toxic gases, and pollutants that threaten public health and environmental sustainability.                     </p>                 </div>                                  <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-green-50 to-emerald-100 dark:from-gray-700 dark:to-gray-600 hover:transform hover:scale-105 transition-all duration-300">                     <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">                         <i class="fas fa-leaf text-3xl text-white"></i>                     </div>                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">Health & Environment</h3>                     <p class="text-gray-600 dark:text-gray-300">                         Our system reduces respiratory diseases, protects ecosystems, and contributes to climate change mitigation by eliminating harmful emissions.                     </p>                 </div>                                  <div class="text-center p-8 rounded-2xl bg-gradient-to-br from-purple-50 to-violet-100 dark:from-gray-700 dark:to-gray-600 hover:transform hover:scale-105 transition-all duration-300">                     <div class="w-20 h-20 bg-purple-600 rounded-full flex items-center justify-center mx-auto mb-6">                         <i class="fas fa-brain text-3xl text-white"></i>                     </div>                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">AI & IoT Integration</h3>  <p class="text-gray-600 dark:text-gray-300">                         Advanced AI algorithms analyze real-time IoT sensor data to optimize purification efficiency and predict maintenance needs.                     </p>                 </div>             </div>         </div>     </section>      <!-- Features Section -->     <section id="features" class="py-20 bg-gray-50 dark:bg-gray-900">         <div class="container mx-auto px-6">             <div class="text-center mb-16">                 <h2 class="text-5xl font-bold text-gray-800 dark:text-white mb-6">Advanced Features</h2>                 <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">                     Cutting-edge technology stack for superior air purification performance                 </p>             </div>                          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">                 <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border-l-4 border-blue-500">                     <i class="fas fa-eye text-4xl text-blue-600 mb-4"></i>                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">AI Smoke Detection</h3>                     <p class="text-gray-600 dark:text-gray-300">                         Computer vision and machine learning algorithms detect smoke patterns and composition in real-time with 99.7% accuracy.                     </p>                 </div>                                  <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border-l-4 border-green-500">                     <i class="fas fa-wifi text-4xl text-green-600 mb-4"></i>                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">IoT Sensor Network</h3>                     <p class="text-gray-600 dark:text-gray-300">                         Distributed sensor network monitors air quality parameters including PM2.5, CO2, toxic gases, temperature, and humidity.                     </p>                 </div>                                  <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border-l-4 border-purple-500">                     <i class="fas fa-chart-line text-4xl text-purple-600 mb-4"></i>                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">Efficiency Tracking</h3>                     <p class="text-gray-600 dark:text-gray-300">                         Smart algorithms track purification efficiency and automatically adjust system parameters for optimal performance.                     </p>                 </div>                                  <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border-l-4 border-red-500">                     <i class="fas fa-crystal-ball text-4xl text-red-600 mb-4"></i>                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">Predictive Analytics</h3>                     <p class="text-gray-600 dark:text-gray-300">                         AI-powered forecasting predicts air quality trends, maintenance needs, and system optimization opportunities.                     </p>                 </div>                                  <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border-l-4 border-yellow-500">                     <i class="fas fa-bolt text-4xl text-yellow-600 mb-4"></i>                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">Energy Efficient</h3>                     <p class="text-gray-600 dark:text-gray-300">                         Smart power management reduces energy consumption by up to 40% while maintaining peak purification performance.                     </p>                 </div> <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-300 border-l-4 border-indigo-500">                     <i class="fas fa-mobile-alt text-4xl text-indigo-600 mb-4"></i>                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white">Remote Monitoring</h3>                     <p class="text-gray-600 dark:text-gray-300">                         Cloud-based dashboard enables remote monitoring and control from anywhere with real-time alerts and notifications.                     </p>                 </div>             </div>         </div>     </section>      <!-- Live Dashboard Section -->     <section id="dashboard" class="py-20 bg-white dark:bg-gray-800">         <div class="container mx-auto px-6">             <div class="text-center mb-16">                 <h2 class="text-5xl font-bold text-gray-800 dark:text-white mb-6">Live Sensor Dashboard</h2>                 <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">                     Real-time monitoring of air quality parameters with AI-powered analytics                 </p>                 <div class="mt-4 flex justify-center items-center space-x-2">                     <div class="w-3 h-3 bg-green-500 rounded-full animate-pulse"></div>                     <span class="text-green-600 font-semibold">Live Data Stream Active</span>                 </div>             </div>                          <!-- Sensor Gauges -->             <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">                 <div class="bg-gradient-to-br from-blue-50 to-blue-100 dark:from-gray-700 dark:to-gray-600 p-8 rounded-2xl text-center">                     <h3 class="text-xl font-bold mb-4 text-gray-800 dark:text-white">PM2.5 Level</h3>                     <div class="gauge-container mx-auto mb-4">                         <svg width="200" height="200" class="transform -rotate-90">                             <circle cx="100" cy="100" r="80" class="gauge-bg"></circle>                             <circle cx="100" cy="100" r="80" class="gauge-fill" id="pm25-gauge" stroke-dasharray="0 502"></circle>                         </svg>                         <div class="absolute inset-0 flex items-center justify-center">                             <div class="text-center">                                 <div class="text-3xl font-bold text-blue-600" id="pm25-value">0</div>                                 <div class="text-sm text-gray-600 dark:text-gray-300">μg/m³</div>                             </div>                         </div>                     </div>                     <div class="text-sm text-gray-600 dark:text-gray-300">Safe: <35 | Moderate: 35-75 | Unhealthy: >75</div>                 </div>                                  <div class="bg-gradient-to-br from-green-50 to-green-100 dark:from-gray-700 dark:to-gray-600 p-8 rounded-2xl text-center">                     <h3 class="text-xl font-bold mb-4 text-gray-800 dark:text-white">CO2 Level</h3>                     <div class="gauge-container mx-auto mb-4">                         <svg width="200" height="200" class="transform -rotate-90">                             <circle cx="100" cy="100" r="80" class="gauge-bg"></circle>                             <circle cx="100" cy="100" r="80" class="gauge-fill" id="co2-gauge" stroke-dasharray="0 502" stroke="#10b981"></circle>                         </svg>                         <div class="absolute inset-0 flex items-center justify-center">                             <div class="text-center">                                 <div class="text-3xl font-bold text-green-600" id="co2-value">0</div>                                 <div class="text-sm text-gray-600 dark:text-gray-300">ppm</div>                             </div>                         </div>                     </div>                     <div class="text-sm text-gray-600 dark:text-gray-300">Good: <400 | Acceptable: 400-1000 | Poor: >1000</div>                 </div> <div class="bg-gradient-to-br from-red-50 to-red-100 dark:from-gray-700 dark:to-gray-600 p-8 rounded-2xl text-center">                     <h3 class="text-xl font-bold mb-4 text-gray-800 dark:text-white">Toxic Gas</h3>                     <div class="gauge-container mx-auto mb-4">                         <svg width="200" height="200" class="transform -rotate-90">                             <circle cx="100" cy="100" r="80" class="gauge-bg"></circle>                             <circle cx="100" cy="100" r="80" class="gauge-fill" id="toxic-gauge" stroke-dasharray="0 502" stroke="#ef4444"></circle>                         </svg>                         <div class="absolute inset-0 flex items-center justify-center">                             <div class="text-center">                                 <div class="text-3xl font-bold text-red-600" id="toxic-value">0</div>                                 <div class="text-sm text-gray-600 dark:text-gray-300">ppb</div>                             </div>                         </div>                     </div>                     <div class="text-sm text-gray-600 dark:text-gray-300">Safe: <50 | Caution: 50-100 | Danger: >100</div>                 </div>             </div>                          <!-- Environmental Parameters -->             <div class="grid md:grid-cols-2 gap-8 mb-12">                 <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow-lg">                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white flex items-center">                         <i class="fas fa-thermometer-half text-orange-500 mr-3"></i>Temperature                     </h3>                     <div class="text-4xl font-bold text-orange-500 mb-2" id="temperature-value">0°C</div>                     <div class="text-sm text-gray-600 dark:text-gray-300">Optimal range: 18-24°C</div>                 </div>                                  <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow-lg">                     <h3 class="text-2xl font-bold mb-4 text-gray-800 dark:text-white flex items-center">                         <i class="fas fa-tint text-blue-500 mr-3"></i>Humidity                     </h3>                     <div class="text-4xl font-bold text-blue-500 mb-2" id="humidity-value">0%</div>                     <div class="text-sm text-gray-600 dark:text-gray-300">Optimal range: 40-60%</div>                 </div>             </div>                          <!-- Real-time Charts -->             <div class="grid md:grid-cols-2 gap-8">                 <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow-lg">                     <h3 class="text-xl font-bold mb-4 text-gray-800 dark:text-white">Air Quality Trend (Last 10 Minutes)</h3>                     <canvas id="airQualityChart" width="400" height="200"></canvas>                 </div>                                  <div class="bg-white dark:bg-gray-700 p-6 rounded-2xl shadow-lg">                     <h3 class="text-xl font-bold mb-4 text-gray-800 dark:text-white">Purification Efficiency</h3>                     <canvas id="efficiencyChart" width="400" height="200"></canvas>                 </div>             </div>         </div>     </section>      <!-- AI Insights Section -->     <section id="insights" class="py-20 bg-gray-50 dark:bg-gray-900">         <div class="container mx-auto px-6">             <div class="text-center mb-16">                 <h2 class="text-5xl font-bold text-gray-800 dark:text-white mb-6">AI-Powered Insights</h2>                 <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">                     Advanced machine learning algorithms provide predictive analytics and optimization recommendations                 </p>             </div>                          <div class="grid lg:grid-cols-2 gap-12 mb-12">                 <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg">                     <h3 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white flex items-center"> <i class="fas fa-chart-line text-blue-600 mr-3"></i>Air Quality Forecast                     </h3>                     <canvas id="forecastChart" width="400" height="300"></canvas>                     <div class="mt-4 p-4 bg-blue-50 dark:bg-blue-900/20 rounded-lg">                         <p class="text-sm text-blue-800 dark:text-blue-200">                             <i class="fas fa-info-circle mr-2"></i>                             AI predicts air quality will improve by 15% over the next 6 hours based on current purification trends.                         </p>                     </div>                 </div>                                  <div class="bg-white dark:bg-gray-800 p-8 rounded-2xl shadow-lg">                     <h3 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white flex items-center">                         <i class="fas fa-balance-scale text-green-600 mr-3"></i>Before vs After Purification                     </h3>                     <canvas id="comparisonChart" width="400" height="300"></canvas>                     <div class="mt-4 p-4 bg-green-50 dark:bg-green-900/20 rounded-lg">                         <p class="text-sm text-green-800 dark:text-green-200">                             <i class="fas fa-check-circle mr-2"></i>                             Current system efficiency: 94.2% reduction in harmful particles                         </p>                     </div>                 </div>             </div>                          <!-- AI Recommendations -->             <div class="bg-gradient-to-r from-purple-600 to-blue-600 p-8 rounded-2xl text-white">                 <h3 class="text-3xl font-bold mb-6 flex items-center">                     <i class="fas fa-robot mr-3"></i>AI Optimization Recommendations                 </h3>                 <div class="grid md:grid-cols-3 gap-6">                     <div class="bg-white/10 p-6 rounded-xl backdrop-blur-sm">                         <i class="fas fa-cog text-3xl mb-4"></i>                         <h4 class="text-xl font-bold mb-2">System Optimization</h4>                         <p class="text-sm opacity-90">Increase fan speed by 12% to improve particle capture efficiency during peak hours.</p>                     </div>                     <div class="bg-white/10 p-6 rounded-xl backdrop-blur-sm">                         <i class="fas fa-wrench text-3xl mb-4"></i>                         <h4 class="text-xl font-bold mb-2">Maintenance Alert</h4>                         <p class="text-sm opacity-90">Filter replacement recommended in 72 hours based on current usage patterns.</p>                     </div>                     <div class="bg-white/10 p-6 rounded-xl backdrop-blur-sm">                         <i class="fas fa-leaf text-3xl mb-4"></i>                         <h4 class="text-xl font-bold mb-2">Energy Savings</h4>                         <p class="text-sm opacity-90">Reduce power consumption by 8% during low-pollution periods without affecting performance.</p>                     </div>                 </div>             </div>         </div>     </section>      <!-- Contact Section -->     <section id="contact" class="py-20 bg-white dark:bg-gray-800">         <div class="container mx-auto px-6">             <div class="text-center mb-16">                 <h2 class="text-5xl font-bold text-gray-800 dark:text-white mb-6">Get In Touch</h2>                 <p class="text-xl text-gray-600 dark:text-gray-300 max-w-3xl mx-auto">                     Ready to transform your air quality? Contact our team of experts today.                 </p>             </div>                          <div class="max-w-4xl mx-auto">                 <div class="grid md:grid-cols-2 gap-12">                     <div>                         <h3 class="text-2xl font-bold mb-6 text-gray-800 dark:text-white">Contact Information</h3>                         <div class="space-y-4">                             <div class="flex items-center">                                 <i class="fas fa-envelope text-blue-600 text-xl mr-4"></i> <span class="text-gray-600 dark:text-gray-300">info@cleantech-ai.com</span>                             </div>                             <div class="flex items-center">                                 <i class="fas fa-phone text-blue-600 text-xl mr-4"></i>                                 <span class="text-gray-600 dark:text-gray-300">+1 (555) 123-4567</span>                             </div>                             <div class="flex items-center">                                 <i class="fas fa-map-marker-alt text-blue-600 text-xl mr-4"></i>                                 <span class="text-gray-600 dark:text-gray-300">123 Clean Air Drive, Tech City, TC 12345</span>                             </div>                         </div>                                                  <div class="mt-8">                             <h4 class="text-xl font-bold mb-4 text-gray-800 dark:text-white">Follow Us</h4>                             <div class="flex space-x-4">                                 <a href="#" class="w-12 h-12 bg-blue-600 text-white rounded-full flex items-center justify-center hover:bg-blue-700 transition-colors">                                     <i class="fab fa-linkedin"></i>                                 </a>                                 <a href="#" class="w-12 h-12 bg-blue-400 text-white rounded-full flex items-center justify-center hover:bg-blue-500 transition-colors">                                     <i class="fab fa-twitter"></i>                                 </a>                                 <a href="#" class="w-12 h-12 bg-red-600 text-white rounded-full flex items-center justify-center hover:bg-red-700 transition-colors">                                     <i class="fas fa-envelope"></i>                                 </a>                             </div>                         </div>                     </div>                                          <div>                         <form id="contactForm" class="space-y-6">                             <div>                                 <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Name</label>                                 <input type="text" id="name" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white">                             </div>                             <div>                                 <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Email</label>                                 <input type="email" id="email" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white">                             </div>                             <div>                                 <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-2">Message</label>                                 <textarea id="message" rows="5" required class="w-full px-4 py-3 border border-gray-300 dark:border-gray-600 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent dark:bg-gray-700 dark:text-white"></textarea>                             </div>                             <button type="submit" class="w-full bg-blue-600 text-white py-3 px-6 rounded-lg hover:bg-blue-700 transition-colors font-semibold">                                 <i class="fas fa-paper-plane mr-2"></i>Send Message                             </button>                         </form>                     </div>                 </div>             </div>         </div>     </section>      <!-- AI Chatbot -->     <div id="chatbot" class="fixed bottom-6 right-6 z-50">         <button id="chatToggle" class="w-16 h-16 bg-blue-600 text-white rounded-full shadow-lg hover:bg-blue-700 transition-all duration-300 flex items-center justify-center pulse-glow">             <i class="fas fa-robot text-2xl"></i> </button>                  <div id="chatWindow" class="hidden absolute bottom-20 right-0 w-80 h-96 bg-white dark:bg-gray-800 rounded-2xl shadow-2xl border border-gray-200 dark:border-gray-700">             <div class="p-4 bg-blue-600 text-white rounded-t-2xl">                 <h3 class="font-bold">AI Assistant</h3>                 <p class="text-sm opacity-90">Ask me about our technology!</p>             </div>             <div id="chatMessages" class="h-64 p-4 overflow-y-auto">                 <div class="bg-gray-100 dark:bg-gray-700 p-3 rounded-lg mb-3">                     <p class="text-sm">Hello! I'm your AI assistant. How can I help you learn about our smoke purification technology?</p>                 </div>             </div>             <div class="p-4 border-t border-gray-200 dark:border-gray-700">                 <div class="flex">                     <input type="text" id="chatInput" placeholder="Type your question..." class="flex-1 px-3 py-2 border border-gray-300 dark:border-gray-600 rounded-l-lg focus:outline-none focus:ring-2 focus:ring-blue-500 dark:bg-gray-700 dark:text-white">                     <button id="chatSend" class="bg-blue-600 text-white px-4 py-2 rounded-r-lg hover:bg-blue-700 transition-colors">                         <i class="fas fa-paper-plane"></i>                     </button>                 </div>             </div>         </div>     </div>      
+ <!-- Footer -->
+    <footer class="bg-gray-800 dark:bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6 text-center">
+            <div class="text-2xl font-bold mb-4">
+                <i class="fas fa-wind mr-2"></i>CleanTech AI
+            </div>
+            <p class="text-gray-400 mb-6">Revolutionizing air quality through intelligent technology</p>
+            <p class="text-gray-500">© 2025 CleanTech AI. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode toggle functionality
+        const darkModeToggle = document.getElementById('darkModeToggle');
+        const html = document.documentElement;
+        
+        darkModeToggle.addEventListener('click', () => {
+            html.classList.toggle('dark');
+            localStorage.setItem('darkMode', html.classList.contains('dark'));
+        });
+        
+        // Load saved dark mode preference
+        if (localStorage.getItem('darkMode') === 'true') {
+            html.classList.add('dark');
+        }
+
+        // Live sensor data simulation
+        let sensorData = {
+            pm25: 0,
+            co2: 0,
+            toxic: 0,
+            temperature: 0,
+            humidity: 0
+        };
+
+        // Historical data for charts
+        let airQualityHistory = [];
+        let efficiencyHistory = [];
+        let forecastData = [];
+        
+        // Initialize charts
+        let airQualityChart, efficiencyChart, forecastChart, comparisonChart;
+        
+        function initializeCharts() {
+            const isDark = html.classList.contains('dark');
+            const textColor = isDark ? '#f7fafc' : '#374151';
+            const gridColor = isDark ? '#4a5568' : '#e5e7eb';
+            
+            // Air Quality Trend Chart
+            const airQualityCtx = document.getElementById('airQualityChart').getContext('2d');
+            airQualityChart = new Chart(airQualityCtx, {
+                type: 'line',
+                data: {
+                    labels: [],
+                    datasets: [{
+                        label: 'PM2.5',
+                        data: [],
+                        borderColor: '#3b82f6',
+                        backgroundColor: 'rgba(59, 130, 246, 0.1)',
+                        tension: 0.4
+                    }, {
+                        label: 'CO2',
+                        data: [],
+                        borderColor: '#10b981',
+                        backgroundColor: 'rgba(16, 185, 129, 0.1)',
+                        tension: 0.4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: {
+labels: { color: textColor }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            ticks: { color: textColor },
+                            grid: { color: gridColor }
+                        },
+                        y: {
+                            ticks: { color: textColor },
+                            grid: { color: gridColor }
+                        }
+                    }
+                }
+            });
+            
+            // Efficiency Chart
+            const efficiencyCtx = document.getElementById('efficiencyChart').getContext('2d');
+            efficiencyChart = new Chart(efficiencyCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['Purified', 'Remaining'],
+                    datasets: [{
+                        data: [94, 6],
+                        backgroundColor: ['#10b981', '#ef4444'],
+                        borderWidth: 0
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: {
+                            labels: { color: textColor }
+                        }
+                    }
+                }
+            });
+            
+            // Forecast Chart
+            const forecastCtx = document.getElementById('forecastChart').getContext('2d');
+            forecastChart = new Chart(forecastCtx, {
+                type: 'line',
+                data: {
+                    labels: ['Now', '+1h', '+2h', '+3h', '+4h', '+5h', '+6h'],
+                    datasets: [{
+                        label: 'Predicted Air Quality Index',
+                        data: [65, 62, 58, 55, 52, 48, 45],
+                        borderColor: '#8b5cf6',
+                        backgroundColor: 'rgba(139, 92, 246, 0.1)',
+                        tension: 0.4,
+                        fill: true
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: {
+                            labels: { color: textColor }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            ticks: { color: textColor },
+                            grid: { color: gridColor }
+                        },
+                        y: {
+                            ticks: { color: textColor },
+                            grid: { color: gridColor }
+                        }
+                    }
+                }
+            });
+            
+            // Comparison Chart
+            const comparisonCtx = document.getElementById('comparisonChart').getContext('2d');
+            comparisonChart = new Chart(comparisonCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['PM2.5', 'CO2', 'Toxic Gases', 'Overall AQI'],
+                    datasets: [{
+                        label: 'Before Purification',
+                        data: [85, 1200, 150, 120],
+                        backgroundColor: '#ef4444'
+                    }, {
+                        label: 'After Purification',
+                        data: [12, 380, 8, 25],
+                        backgroundColor: '#10b981'
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: {
+                            labels: { color: textColor }
+                        }
+                    },
+                    scales: {
+                        x: {
+                            ticks: { color: textColor },
+                            grid: { color: gridColor }
+                        },
+                        y: {
+                            ticks: { color: textColor },
+                            grid: { color: gridColor }
+                        }
+                    }
+                }
+            });
+        }
+// Update gauge visualization
+        function updateGauge(gaugeId, value, maxValue, color) {
+            const gauge = document.getElementById(gaugeId);
+            const circumference = 2 * Math.PI * 80; // radius = 80
+            const percentage = Math.min(value / maxValue, 1);
+            const strokeDasharray = ${circumference * percentage} ${circumference};
+            gauge.style.strokeDasharray = strokeDasharray;
+            if (color) gauge.style.stroke = color;
+        }
+        
+        // Generate realistic sensor data with some variation
+        function generateSensorData() {
+            const time = Date.now();
+            const baseValues = {
+                pm25: 15 + Math.sin(time / 60000) * 10, // Oscillates between 5-25
+                co2: 400 + Math.sin(time / 45000) * 200, // Oscillates between 200-600
+                toxic: 20 + Math.sin(time / 30000) * 15, // Oscillates between 5-35
+                temperature: 22 + Math.sin(time / 90000) * 3, // Oscillates between 19-25
+                humidity: 50 + Math.sin(time / 75000) * 10 // Oscillates between 40-60
+            };
+            
+            // Add some random variation
+            Object.keys(baseValues).forEach(key => {
+                baseValues[key] += (Math.random() - 0.5) * 5;
+                baseValues[key] = Math.max(0, baseValues[key]); // Ensure non-negative
+            });
+            
+            return baseValues;
+        }
+        
+        // Update all sensor displays
+        function updateSensorDisplays() {
+            sensorData = generateSensorData();
+            
+            // Update gauge values and displays
+            document.getElementById('pm25-value').textContent = Math.round(sensorData.pm25);
+            document.getElementById('co2-value').textContent = Math.round(sensorData.co2);
+            document.getElementById('toxic-value').textContent = Math.round(sensorData.toxic);
+            document.getElementById('temperature-value').textContent = Math.round(sensorData.temperature) + '°C';
+            document.getElementById('humidity-value').textContent = Math.round(sensorData.humidity) + '%';
+            
+            // Update gauges with appropriate colors based on values
+            updateGauge('pm25-gauge', sensorData.pm25, 100, 
+                sensorData.pm25 < 35 ? '#10b981' : sensorData.pm25 < 75 ? '#f59e0b' : '#ef4444');
+            updateGauge('co2-gauge', sensorData.co2, 1500, 
+                sensorData.co2 < 400 ? '#10b981' : sensorData.co2 < 1000 ? '#f59e0b' : '#ef4444');
+            updateGauge('toxic-gauge', sensorData.toxic, 200, 
+                sensorData.toxic < 50 ? '#10b981' : sensorData.toxic < 100 ? '#f59e0b' : '#ef4444');
+            
+            // Update chart data
+            const currentTime = new Date().toLocaleTimeString();
+            
+            if (airQualityHistory.length >= 10) {
+                airQualityHistory.shift();
+                airQualityChart.data.labels.shift();
+                airQualityChart.data.datasets[0].data.shift();
+                airQualityChart.data.datasets[1].data.shift();
+            }
+            
+            airQualityHistory.push(sensorData);
+            airQualityChart.data.labels.push(currentTime);
+            airQualityChart.data.datasets[0].data.push(sensorData.pm25);
+            airQualityChart.data.datasets[1].data.push(sensorData.co2 / 10); // Scale down CO2 for visibility
+            airQualityChart.update('none');
+            
+            // Update efficiency chart based on current air quality
+            const efficiency = Math.max(85, 100 - (sensorData.pm25 + sensorData.toxic) / 10);
+            efficiencyChart.data.datasets[0].data = [efficiency, 100 - efficiency];
+            efficiencyChart.update('none');
+        }
+        
+        // Chatbot functionality
+        const chatToggle = document.getElementById('chatToggle');
+        const chatWindow = document.getElementById('chatWindow');
+        const chatMessages = document.getElementById('chatMessages');
+        const chatInput = document.getElementById('chatInput');
+const chatSend = document.getElementById('chatSend');
+        
+        const chatResponses = {
+            'hello': 'Hello! I\'m here to help you understand our AI smoke purification technology. What would you like to know?',
+            'how does it work': 'Our system uses AI algorithms to analyze real-time sensor data and optimize purification processes. IoT sensors monitor air quality parameters, and machine learning models predict and prevent air quality issues.',
+            'sensors': 'We monitor PM2.5 particles, CO2 levels, toxic gases, temperature, and humidity using advanced IoT sensors that update every few seconds.',
+            'ai': 'Our AI system uses machine learning to predict air quality trends, optimize energy consumption, and provide maintenance recommendations. It learns from historical data to improve performance continuously.',
+            'efficiency': 'Our system achieves up to 94% purification efficiency, removing harmful particles and gases while maintaining energy-efficient operation.',
+            'cost': 'Our solutions are designed to be cost-effective with significant ROI through energy savings, reduced health costs, and regulatory compliance. Contact us for a custom quote.',
+            'installation': 'Installation typically takes 2-3 days depending on facility size. Our team handles everything from setup to training your staff.',
+            'maintenance': 'The AI system predicts maintenance needs and sends alerts. Regular filter changes and system checks are recommended every 3-6 months.',
+            'default': 'I can help you with information about our technology, sensors, AI capabilities, efficiency, costs, installation, and maintenance. What specific aspect interests you?'
+        };
+        
+        chatToggle.addEventListener('click', () => {
+            chatWindow.classList.toggle('hidden');
+        });
+        
+        function addChatMessage(message, isUser = false) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = p-3 rounded-lg mb-3 ${isUser ? 'bg-blue-600 text-white ml-8' : 'bg-gray-100 dark:bg-gray-700 mr-8'};
+            messageDiv.innerHTML = <p class="text-sm">${message}</p>;
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+        
+        function getChatResponse(input) {
+            const lowerInput = input.toLowerCase();
+            for (const [key, response] of Object.entries(chatResponses)) {
+                if (lowerInput.includes(key)) {
+                    return response;
+                }
+            }
+            return chatResponses.default;
+        }
+        
+        function sendChatMessage() {
+            const message = chatInput.value.trim();
+            if (message) {
+                addChatMessage(message, true);
+                chatInput.value = '';
+                
+                setTimeout(() => {
+                    const response = getChatResponse(message);
+                    addChatMessage(response);
+                }, 1000);
+            }
+        }
+        
+        chatSend.addEventListener('click', sendChatMessage);
+        chatInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendChatMessage();
+            }
+        });
+        
+        // Contact form handling
+        document.getElementById('contactForm').addEventListener('submit', (e) => {
+            e.preventDefault();
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const message = document.getElementById('message').value;
+            
+            // Simulate form submission
+            alert(`Thank you, ${name}! Your message has been received. We'll contact you at ${email} within 24 hours.`);
+            
+            // Reset form
+            document.getElementById('contactForm').reset();
+        });
+        
+        // Initialize everything when page loads
+        document.
+addEventListener('DOMContentLoaded', () => {
+            initializeCharts();
+            updateSensorDisplays();
+            
+            // Update sensor data every 3 seconds
+            setInterval(updateSensorDisplays, 3000);
+            
+            // Update charts theme when dark mode changes
+            const observer = new MutationObserver(() => {
+                setTimeout(() => {
+                    initializeCharts();
+                }, 100);
+            });
+            observer.observe(html, { attributes: true, attributeFilter: ['class'] });
+        });
+        
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97efd82856538a14',t:'MTc1Nzg1MjQ4OS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
